@@ -1,0 +1,12 @@
+import{Zn as e,ct as s,m,st as r,x}from"./three.core.BWEr5lQI.js";import{c}from"./materiais.B7a-H8sA.js";import{i,t}from"./corpos.CAHffDB6.js";var a=a=>{let{cena:l,camera:u,vista:d}=a;u.fov=32,Object.assign(d,{modo:`orbita`,giro:.12,altura:.22,minAltura:-.5,maxAltura:1.1}),l.background=new m(`#040f17`),a.luzes(1.1),l.add(c(t(1862),{tamanho:2.2}));let f={casca:{value:.05},mexe:{value:0},resta:{value:1},uranio:{value:0}},{grupo:p,miolo:n,ponto:h}=i(a,2,`
+    float a = atan(p.y, p.x);
+    float parado = 1.0 - exp(-pow(max(0.0, 1.0 - r) / casca, 1.6) * 1.7);
+    // Correntes: jatos quentes sobem, placas frias descem, e o miolo gira
+    float onda = nuvem(p * 5.0 + nuvem(p * 3.5 + t * 0.03) * 1.6);
+    float jato = smoothstep(0.35, 0.95, 0.5 + 0.5 * sin(a * 9.0 + onda * 3.0 + sin(r * 7.0 - t * 0.35) * 0.7));
+    float vivo = (0.52 + 0.3 * jato + 0.22 * onda) * (1.0 - exp(-pow(max(0.0, 1.0 - r) / 0.03, 1.4)));
+    vivo = mix(vivo, 1.0, 1.0 - smoothstep(0.5, 0.56, r));
+    float q = mix(parado * (0.74 + 0.22 * nuvem(p * 6.0) + 0.1 * (1.0 - r)), vivo * (0.55 + 0.45 * resta), mexe);
+    c = brasa(q);
+    float grao = step(0.988, acaso(floor(p * 90.0))) * smoothstep(0.55, 0.62, r) * uranio;
+    c += vec3(0.35, 1.0, 0.35) * grao * (0.65 + 0.35 * sin(t * 4.0 + p.x * 90.0));`,f);l.add(p);let g=h(1,.5,.05),_=new r(new x(.02,.02,1,8),new s({color:`#e6f1ef`})),v=h(.93,.5,.05);_.position.copy(g).lerp(v,.5),_.scale.y=g.distanceTo(v),_.quaternion.setFromUnitVectors(new e(0,1,0),g.clone().sub(v).normalize()),l.add(_),a.rotulo(`a mina, onde se mede`,g,{classe:`forte`,dy:-20,dx:30,peso:5});let y=a.rotulo(``,h(.95,-.3,.04),{dy:6,peso:4}),b=a.rotulo(``,h(.55,.05,.04),{peso:3}),o=a.rotulo(`urânio, tório e potássio`,h(.8,-1.05,.04),{peso:2,visivel:0});return{quadro(e,s,m){let r=a.calmo?1:1-Math.exp(-e*5);f.casca.value+=(Math.min(.6,3*m.frio/6371)-f.casca.value)*r,f.mexe.value+=(Number(m.manto)-f.mexe.value)*r,f.resta.value+=(m.resta-f.resta.value)*r,f.uranio.value+=(Number(m.uranio)-f.uranio.value)*r,n.uniforms.t.value=s,y.texto=m.manto?`casca fria, sempre fina`:`o frio entrou ${Math.round(m.frio/10)*10} km`,b.texto=m.manto?`pedra que escorre e traz calor`:`pedra parada, ainda quente`,o.visivel=+!!m.uranio;let x=a.tela.L>600;d.alvo.set(x?.55:0,0,0),d.dist=8.4*Math.max(1,1.12/(a.tela.L/a.tela.A))}}};export{a as montar};

@@ -1,0 +1,1 @@
+var e=0xc1c12c,t=e=>1/Math.sqrt(1-1/e);function n(e){let t=Math.min(1,Math.sqrt(27)/2/e*Math.sqrt(1-1/e)),n=Math.asin(t)*180/Math.PI;return e<1.5?180-n:n}var r=e=>1+23*.004347826086956525**(e/100);export{n as i,t as n,r,e as t};

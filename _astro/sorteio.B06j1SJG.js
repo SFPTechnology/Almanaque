@@ -1,0 +1,1 @@
+function e(e){let t=Math.abs(Math.trunc(e))%0x7ffffffe+1;for(let e=0;e<3;e++)t=t*48271%0x7fffffff;return()=>(t=t*48271%0x7fffffff)/0x7fffffff}export{e as t};

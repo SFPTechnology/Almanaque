@@ -1,0 +1,1 @@
+var e=e=>(5/(256*Math.max(e,1e-4)))**(3/8)*(0x88c8e57bf1c090000/299792458**3)**(-5/8)/Math.PI/2,t=t=>Math.max(24,Math.cbrt(3637236564e11/(2*Math.PI*e(t))**2)/1e3),n=e=>1-Math.exp(-e/2.6),r=e=>1/(1+(Math.max(0,e-.6)/1.9)**1.3);export{e as i,r as n,n as r,t};

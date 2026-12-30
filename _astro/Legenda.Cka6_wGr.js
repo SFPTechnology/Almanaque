@@ -1,0 +1,1 @@
+/* empty css                           */import{t}from"./jsx-runtime.DnhVv19e.js";var e=t();function n({itens:t}){return e.jsx(`ul`,{className:`peca-legenda`,children:t.map((t,n)=>e.jsxs(`li`,{children:[e.jsx(`i`,{"data-forma":t.forma??`bola`,style:{color:t.cor},"aria-hidden":`true`}),t.texto]},n))})}export{n as t};

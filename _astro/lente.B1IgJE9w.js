@@ -1,0 +1,1 @@
+var e=.6,t=(e,t=Math.random)=>({x:.15+.7*t(),y:.12+.36*t(),e:.15*.7**(e-1)}),n=(e,t)=>Math.round(100*Math.hypot(e.x-t.x,e.y-t.y));export{n,t as r,e as t};

@@ -1,0 +1,1 @@
+import{f as e,t}from"./orbita.DxNaxZ0J.js";var n=n=>t/e(n),r=e=>360*(n(e)-1),i=e=>Math.abs(r(e))<4;function a(e,t,r){let[i,a]=[e*2*Math.PI,r*Math.PI/180],o=Math.asin(Math.sin(a)*Math.sin(i)),s=Math.floor(e)*360,c=Math.atan2(Math.cos(a)*Math.sin(i),Math.cos(i))*180/Math.PI;return c<0&&(c+=360),{lat:o*180/Math.PI,lon:c+s-e*360/n(t)}}export{n as i,i as n,a as r,r as t};

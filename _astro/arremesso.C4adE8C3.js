@@ -1,0 +1,1 @@
+var e=e=>100+(40-e)*5,t=(t,n)=>n*5/(e(t)+5);function n(e,n){let r=0;for(let i=1;i<=e;i++)r+=t(i,n);return r}export{e as n,n as r,t};

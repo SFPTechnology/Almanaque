@@ -1,0 +1,1 @@
+var e={terra:1,marte:1.52,jupiter:5.2,saturno:9.58,urano:19.2,netuno:30.07,voyager:173.14},t=e=>470/(.2*(1361/e**2)),n=e=>1/e**2,r=e=>e*499.005,[i,a]=[1,200],o=e=>i*(a/i)**(e/100),s=e=>100*Math.log(e/i)/Math.log(a/i),c=7140;export{n as a,e as i,o as n,t as o,r,s,c as t};

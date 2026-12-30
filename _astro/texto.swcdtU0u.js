@@ -1,0 +1,1 @@
+var e=e=>e.normalize(`NFKD`).replace(/[\u0300-\u036f]/g,``).toLowerCase();export{e as t};

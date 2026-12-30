@@ -1,0 +1,1 @@
+import{i,n,u}from"./orbita.DxNaxZ0J.js";var r=n/i**2,e=864e8,a=696929e-15,o=i=>-.5*r*e/u(i),s=i=>(a-r/u(i))*e,c=i=>o(i)+s(i),l=1.5*r/a-u(0),t=(n,u=1)=>Math.abs(c(n))*u*i/1e6;export{c as a,o as i,t as n,s as r,l as t};
