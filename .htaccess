@@ -28,7 +28,7 @@ ErrorDocument 404 /404.html
     Header set Cache-Control "no-cache"
   </FilesMatch>
   # Arquivos de _astro levam o conteúdo no nome, então nunca ficam velhos.
-  <If "%{REQUEST_URI} =~ m#^/_astro/#">
+  <If "%{REQUEST_URI} =~ m#^/(pronto/)?_astro/#">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </If>
 </IfModule>

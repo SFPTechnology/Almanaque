@@ -1,0 +1,1 @@
+import{n,t}from"./usarAcervo.BIcEcXW2.js";import{t as e}from"./jsx-runtime.DnhVv19e.js";var r=e();function i({assunto:e}){let{itens:i}=t(e);return i?.length?r.jsx(`ul`,{className:`itens`,children:i.map(t=>r.jsx(n,{item:t,noAssunto:!0},t.id))}):null}export{i as default};

@@ -1,0 +1,1 @@
+var e=273.15,t=(t,n)=>Math.max(0,1-(n+e)/(t+e)),n=(t,n)=>Math.max(0,1-Math.sqrt((n+e)/(t+e))),r=[{graus:100,nome:`o vapor de uma chaleira`},{graus:325,nome:`uma usina nuclear`},{graus:565,nome:`uma usina a carvão`},{graus:1500,nome:`uma turbina a gás`}];export{n,t as r,r as t};

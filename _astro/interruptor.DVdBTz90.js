@@ -1,0 +1,1 @@
+var e={lampada:{nome:`Lâmpada`,texto:`uma lâmpada LED de 9 watts`,watts:9,volts:127,fio:1.5},chuveiro:{nome:`Chuveiro`,texto:`um chuveiro de 5.500 watts`,watts:5500,volts:220,fio:4}},t=t=>e[t].watts/e[t].volts,n=n=>t(n)/(834e26*1602e-22*e[n].fio*1e-6),r=(e=10)=>e/2e8,i=e=>n(e)*Math.SQRT2/(2*Math.PI*60);export{n as a,r as i,i as n,t as r,e as t};
